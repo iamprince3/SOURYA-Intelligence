@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+data/cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local-only files
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.log
+.venv/
+__pycache__/
+node_modules/
+.next/
+dist/
+.pio/
