@@ -1,6 +1,8 @@
 # SOURYA Intelligence
 
-![SOURYA Intelligence illustrated cover](docs/portfolio/cover.svg)
+![SOURYA-Intelligence running locally](docs/portfolio/app-screenshot.jpg)
+
+Captured from the running Command Center after a read-only lookup of RELIANCE.NS via Yahoo Finance / yfinance. Historical daily data can be delayed. No trade was submitted.
 
 **Market research workstation** · Python · Streamlit · pandas · SQLite
 
@@ -10,9 +12,6 @@ Inspect historical market data and exercise a simulated order ledger without con
 
 The source includes indicator calculations, a simulated ledger with risk limits, and separate adapters for market data; external feeds can be unavailable.
 
-![Conceptual workflow](docs/portfolio/workflow.svg)
-
-This diagram describes the workflow; it is not an app screenshot.
 
 ## Run locally
 
