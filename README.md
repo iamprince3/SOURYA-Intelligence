@@ -1,8 +1,8 @@
 # SOURYA Intelligence
 
-![SOURYA-Intelligence running locally](docs/portfolio/app-screenshot.jpg)
+![Documented engineering workflow](docs/showcase/workflow.svg)
 
-Captured from the running Command Center after a read-only lookup of RELIANCE.NS via Yahoo Finance / yfinance. Historical daily data can be delayed. No trade was submitted.
+[Engineering case study](docs/showcase/CASE_STUDY.md) · [Run locally](#run-locally)
 
 **Market research workstation** · Python · Streamlit · pandas · SQLite
 
