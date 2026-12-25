@@ -33,4 +33,12 @@ No investment advice, live brokerage execution, or proven returns. Review upstre
 
 ## Credits
 
-Portfolio project: Prince Kumar. Confirm contributor and third-party credits before selecting a license.
+Portfolio project: Prince Kumar.
+
+## License and repository scope
+
+Original application software is available under the [MIT License](LICENSE), subject to [licensing scope and third-party attribution](LICENSE-SCOPE.md).
+
+The code uses yfinance and external market-data adapters. The saved interface screenshot shows a historical stock-symbol analysis, not a personal holdings record. No historical dataset, real account, brokerage credentials, or database is included. Market-data terms remain separate from this software license. The implementation is an educational research and simulated-order tool, not investment advice or live execution.
+
+This publication preserves the original code and historical documented evidence. A separate runtime or physical-hardware test was not performed during this visibility update.
